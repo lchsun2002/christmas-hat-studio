@@ -1,0 +1,20 @@
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.pyc
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 日志与临时目录
+*.log
+_hat_check/
+_skilltest/
+_t/
+_tmp/
+
+# 项目日志与本地配置
+.workbuddy/
