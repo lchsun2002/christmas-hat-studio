@@ -49,12 +49,7 @@ LICENSE                 MIT License
 
 ## 素材与授权
 
-帽子素材来自 [taurusxin/ChristmasHat](https://github.com/taurusxin/ChristmasHat)（MIT License），经检查无水印，已剔除其中 1 张眼罩图片；按 MIT 要求保留出处与授权说明。示例头像为本项目自绘。
-
-## 技术说明
-
-- 自动定位参考了 [LiuXiaolong19920720/Add-Christmas-Hat](https://github.com/LiuXiaolong19920720/Add-Christmas-Hat) 的思路（帽宽 ≈ 1.5 倍脸宽、帽檐对齐额头）并结合 face-api 68 关键点计算倾斜角。
-- 编辑交互使用 Fabric.js，帽子位置以原图像素坐标存储，导出时按原图分辨率重新绘制，避免预览缩放导致导出模糊。
+帽子素材来自 [taurusxin/ChristmasHat](https://github.com/taurusxin/ChristmasHat)（MIT License）；按 MIT 要求保留出处与授权说明。示例头像为本项目自绘。
 
 ## 配套 WorkBuddy skill
 
@@ -65,8 +60,3 @@ LICENSE                 MIT License
 
 > 仓库内没有重复放一份 `skill/assets/template/`（即本项目本身）：脚本在找不到该目录时会自动回退到仓库根目录作为模板。
 
-## 开源协议
-
-- 本项目代码、脚本与示例头像以 [MIT License](./LICENSE) 开源，Copyright (c) 2026 lchsun2002。
-- 帽子素材（`assets/hats/`）来自 [taurusxin/ChristmasHat](https://github.com/taurusxin/ChristmasHat)，同为 MIT License，保留原始署名与授权说明。
-- 页面依赖 [Fabric.js](https://github.com/fabricjs/fabric.js) 5.3.0（MIT）、[@vladmandic/face-api](https://github.com/vladmandic/face-api) 1.7.15（MIT），模型文件随库一同分发。
